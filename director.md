@@ -16,3 +16,22 @@ Petitions and open letters where each signature is a hybrid-signed (secp256k1 + 
 
 ## Log
 - 2026-12-01: folder and director log created; builder 1 dispatched (verify, scaffold, build, deploy).
+
+## Builder 1 report (2026-12-01)
+
+**Gate (hour one): PASSED on both paths.** Test address qor1lzwj0fz45yne2u7xxfpztvcxg56wlaz28d2z9h (memo transfers `mzk:test-fund:...`).
+- REST `GET https://api-testnet.qore.host/cosmos/tx/v1beta1/txs?query=transfer.recipient='<addr>'&order_by=ORDER_BY_ASC&limit=100&page=N` -> 200, tx lists with `body.memo`, MsgSend `from_address`/`to_address`, `tx_responses.height/txhash/timestamp`, and `body.extension_options[]` = `/qorechain.pqc.v1.PQCHybridSignature` (the older research called it non_critical_extension_options; it is `extension_options` now). Pagination is `limit`+`page` (`pagination.limit` is ignored); default order ascending. CORS `*` on both hosts.
+- CometBFT `https://rpc-testnet.qore.host/tx_search?query="transfer.recipient='<addr>'"` -> 200, 20 hits with hash, height, raw tx (memo decoded from protobuf), events (transfer sender/recipient/amount). Block time needs `/block?height=`. Node earliest height 8,790,799.
+- Self-send is accepted by the chain (a `sweeft-login` MsgSend to self seen live). Sending to a brand-new 20-byte address is expected to work (normal Cosmos) but is NOT tested.
+
+**Built** (create-qorechain-dapp 0.14.0, `fullstack-web` template, testnet preset; Vite + React + TS; static; no backend):
+- Creation tx = organiser sends 1 uqor to the derived petition address with memo `segni:v1:{t,h,g,c,n}` (n = nonce). Address = bech32 qor of first 20 bytes of sha256("segni:petition:"+organiser+":"+nonce). A creation is valid only if its sender re-derives the address from the memo nonce (so it cannot be forged); first valid one wins; id = its tx hash. One recipient query returns the petition and all signatures.
+- Signature = 1 uqor to the address, memo `segni:s:<name>`. Tally: one count per sender, late (block time > close), unreadable; creation not a signature.
+- Letter text in link `/#/p/<addr>?x=<b64url>&b=<creation height>` (cap 1400 bytes, link ~<=2000 chars), hash-checked on page. Proof download JSON, degraded state ("Can't reach QoreChain, last checked hh:mm"), "history no longer on this node" when link height < node earliest, explorer links with Testnet hint, Open-in-QoreX link (link.qore.network/browse), sample petition at `#/demo` (fixtures, labelled sample). REST reader -> /lcd Vercel proxy -> CometBFT fallback.
+- Pages: Home, Create, Petition view, Sample.
+
+**Tests:** `npm test` = 26 passing (memo encode/decode, address derivation, tally: duplicate/late/unreadable/forged creation/second creation, text hash + link round-trip, REST and RPC parsing of real saved responses, MsgSend protobuf). Live read check `npm run readcheck`: REST returned 10 transfers to the test address, RPC fallback 20; memos, senders, heights, hashes parsed; correctly reported "no petition" (none are segni memos).
+
+**Deploy:** https://segni.vercel.app (Vercel prod, project segni, team techkeyys-projects). /lcd proxy verified 200.
+
+**Open issues / unverified:** no QoreX session so create and sign txs are untested (window.qorex.native.signAndBroadcast per docs; `txHash` assumed to be the Cosmos hash; `height` may be absent, then the link omits `b`). Send to a fresh derived address untested. Whether `#fragment` survives link.qore.network/browse unknown. Single-wallet, pruning, testnet, dust limits are on the page and in the README. No featured image or video yet. Mobile: sign card sits above the letter on narrow screens.
