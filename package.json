@@ -1,0 +1,32 @@
+{
+  "name": "segni",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Petitions and open letters nobody can fake or quietly edit, signed on QoreChain.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "readcheck": "tsx scripts/readcheck.ts"
+  },
+  "dependencies": {
+    "@noble/hashes": "^2.4.0",
+    "@qorechain/sdk": "^0.14.0",
+    "@scure/base": "^2.4.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.0",
+    "tsx": "^4.23.15",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.0",
+    "vitest": "^2.1.9"
+  },
+  "license": "MIT"
+}

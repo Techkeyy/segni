@@ -1,0 +1,89 @@
+{
+ "txs": [
+  {
+   "body": {
+    "messages": [
+     {
+      "@type": "/cosmos.bank.v1beta1.MsgSend",
+      "from_address": "qor1szl40n4ty089rg9wcg0tgrhmeeyjeywjgr4y6c",
+      "to_address": "qor1lzwj0fz45yne2u7xxfpztvcxg56wlaz28d2z9h",
+      "amount": [
+       {
+        "denom": "uqor",
+        "amount": "61000000"
+       }
+      ]
+     }
+    ],
+    "memo": "mzk:test-fund:pay-swap-phone",
+    "timeout_height": "0",
+    "unordered": false,
+    "timeout_timestamp": null,
+    "extension_options": [
+     {
+      "@type": "/qorechain.pqc.v1.PQCHybridSignature",
+      "algorithm_id": 1,
+      "pqc_signature": "...",
+      "pqc_public_key": null
+     }
+    ],
+    "non_critical_extension_options": []
+   }
+  },
+  {
+   "body": {
+    "messages": [
+     {
+      "@type": "/qorechain.amm.v1.MsgSwapExactOut",
+      "sender": "qor1lzwj0fz45yne2u7xxfpztvcxg56wlaz28d2z9h",
+      "pool_id": "2",
+      "denom_in": "uqor",
+      "token_out": {
+       "denom": "erc20:0x97143B771D34ddb9130b807b135Ae675A5a963CA",
+       "amount": "20000"
+      },
+      "max_in": "8112806"
+     },
+     {
+      "@type": "/cosmos.bank.v1beta1.MsgSend",
+      "from_address": "qor1lzwj0fz45yne2u7xxfpztvcxg56wlaz28d2z9h",
+      "to_address": "qor15xhjueq4thun0v4j9fjtersq2juw5xw6w2zhxd",
+      "amount": [
+       {
+        "denom": "erc20:0x97143B771D34ddb9130b807b135Ae675A5a963CA",
+        "amount": "20000"
+       }
+      ]
+     }
+    ],
+    "memo": "mzk:inv:vtmc3v3fjpa7qf",
+    "timeout_height": "0",
+    "unordered": false,
+    "timeout_timestamp": null,
+    "extension_options": [
+     {
+      "@type": "/qorechain.pqc.v1.PQCHybridSignature",
+      "algorithm_id": 1,
+      "pqc_signature": "...",
+      "pqc_public_key": null
+     }
+    ],
+    "non_critical_extension_options": []
+   }
+  }
+ ],
+ "tx_responses": [
+  {
+   "height": "11074974",
+   "txhash": "844D5128AB737F8858E3C49B208CE07C52ACDFBCB11CA97F0D925EC1AC7E435D",
+   "code": 0,
+   "timestamp": "2026-12-01T07:26:54Z"
+  },
+  {
+   "height": "11074992",
+   "txhash": "5588DF638D12A95C42BF05EA34D783E90442C71BAE62DC0A23C6807FB8A8DF05",
+   "code": 0,
+   "timestamp": "2026-12-01T07:27:20Z"
+  }
+ ]
+}
