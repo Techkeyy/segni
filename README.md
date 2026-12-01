@@ -19,7 +19,7 @@ Segni is for anyone who writes an open letter and wants readers to trust the cou
    ```
 3. Open any transaction in the explorer. It opens on Mainnet, so switch it to **Testnet** (top right); the links use Cosmos tx hashes.
 
-| What | Link |
+| What | Explorer link (switch the explorer to **Testnet**, top right) |
 |---|---|
 | Petition creation tx | [`6F8C1A6B…7939D`](https://explore.qore.network/tx/6F8C1A6B2E01217634C5D7D17D7EE7B26AA893685C5B225421B4C8C9FD87939D?network=testnet) |
 | Signature 1 (account A, counted) | [`31D7FF81…CF86C`](https://explore.qore.network/tx/31D7FF81C9240B87F45B09F623AB79B980408DCD1377B65AFE720A297AFCF86C?network=testnet) |

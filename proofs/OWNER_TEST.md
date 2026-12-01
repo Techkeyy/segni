@@ -6,7 +6,7 @@ Petition "Ship hybrid keys in every wallet before Q-Day", goal 2, created from Q
 - Signature address (derived, no key): `qor16624e98e30qjhavv328chjye29xke700yp4626`
 - Read it yourself: `GET https://api-testnet.qore.host/cosmos/tx/v1beta1/txs?query=transfer.recipient='qor16624e98e30qjhavv328chjye29xke700yp4626'&order_by=ORDER_BY_ASC`
 
-| # | Signer | Memo | Status in Segni | Cosmos tx |
+| # | Signer | Memo | Status in Segni | Explorer (switch to **Testnet**, top right) |
 |---|---|---|---|---|
 | 1 | A `qor18m5p…` | `segni:s:iszekills` | counted | [31D7FF81…](https://explore.qore.network/tx/31D7FF81C9240B87F45B09F623AB79B980408DCD1377B65AFE720A297AFCF86C?network=testnet) |
 | 2 | A `qor18m5p…` | `segni:s:mike` | duplicate, counted once | [AA8996E8…](https://explore.qore.network/tx/AA8996E8CA37167AF0132CC389042C58398D601C649DF3B84AC5913DBD9BA8AD?network=testnet) |
