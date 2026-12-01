@@ -81,10 +81,10 @@ describe("letter text hash check", () => {
   });
   it("share link round-trips unicode text and fits the cap", () => {
     const text = "Čau svete. 你好\nLine two";
-    const link = buildShareLink("https://segni.vercel.app", ADDR, text, 12345);
+    const link = buildShareLink("https://segni-ebon.vercel.app", ADDR, text, 12345);
     const r = parseHash(link.slice(link.indexOf("#")));
     expect(r).toMatchObject({ route: "petition", address: ADDR, text, height: 12345 });
-    const max = buildShareLink("https://segni.vercel.app", ADDR, "a".repeat(MAX_TEXT_BYTES), 11078509);
+    const max = buildShareLink("https://segni-ebon.vercel.app", ADDR, "a".repeat(MAX_TEXT_BYTES), 11078509);
     expect(max.length).toBeLessThanOrEqual(2000);
   });
   it("parses other routes", () => {

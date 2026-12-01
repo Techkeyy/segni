@@ -32,6 +32,7 @@ Petitions and open letters where each signature is a hybrid-signed (secp256k1 + 
 
 **Tests:** `npm test` = 26 passing (memo encode/decode, address derivation, tally: duplicate/late/unreadable/forged creation/second creation, text hash + link round-trip, REST and RPC parsing of real saved responses, MsgSend protobuf). Live read check `npm run readcheck`: REST returned 10 transfers to the test address, RPC fallback 20; memos, senders, heights, hashes parsed; correctly reported "no petition" (none are segni memos).
 
-**Deploy:** https://segni.vercel.app (Vercel prod, project segni, team techkeyys-projects). /lcd proxy verified 200.
+**Deploy:** https://segni-ebon.vercel.app (Vercel prod, project segni, team techkeyys-projects). /lcd proxy verified 200.
 
 **Open issues / unverified:** no QoreX session so create and sign txs are untested (window.qorex.native.signAndBroadcast per docs; `txHash` assumed to be the Cosmos hash; `height` may be absent, then the link omits `b`). Send to a fresh derived address untested. Whether `#fragment` survives link.qore.network/browse unknown. Single-wallet, pruning, testnet, dust limits are on the page and in the README. No featured image or video yet. Mobile: sign card sits above the letter on narrow screens.
+- 2026-12-01 director: segni.vercel.app belongs to someone else (Nuxt page); real alias is segni-ebon.vercel.app, refs fixed. Repo pushed to GitHub Techkeyy/segni.
