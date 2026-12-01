@@ -150,7 +150,7 @@ textarea.linkbox { font-family: var(--mono); font-size: 0.8rem; line-height: 1.4
 .lede { font: 400 1.22rem/1.55 var(--serif); color: var(--ink-2); max-width: 52ch; }
 
 .hero-art { position: relative; padding-bottom: 150px; min-width: 0; }
-.hero-art .quill { position: absolute; right: -22px; bottom: -4px; width: min(290px, 60%); height: auto; mix-blend-mode: multiply; pointer-events: none; z-index: 2; opacity: 0.92; }
+.hero-art .quill { position: absolute; right: -44px; bottom: -105px; width: min(260px, 54%); height: auto; mix-blend-mode: multiply; pointer-events: none; z-index: 2; opacity: 0.92; }
 .sheet { margin: 0; background: var(--sheet); border: 1px solid var(--rule); padding: 28px 28px 14px; border-radius: 3px; transform: rotate(1.2deg); box-shadow: 0 1px 0 #fff inset, 0 30px 50px -30px rgba(40, 30, 10, 0.55), 0 5px 0 -1px var(--paper-2), 0 6px 0 -1px var(--rule); }
 .sheet-kicker { font: 500 0.72rem/1 var(--mono); text-transform: uppercase; letter-spacing: 0.14em; color: var(--ink-3); }
 .sheet h2 { font-size: 1.5rem; margin: 10px 0 12px; }
