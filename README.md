@@ -2,7 +2,7 @@
 
 **Petitions and open letters nobody can pad, forge or quietly edit.** Every signature is a hybrid-signed (secp256k1 + ML-DSA-87) transaction on QoreChain, and the page builds its count only from what it reads back from the chain.
 
-**[Live app](https://segni-ebon.vercel.app)** · **[A real petition, read live](https://segni-ebon.vercel.app/#/p/qor16624e98e30qjhavv328chjye29xke700yp4626?b=11079256)** · **[Proof: two QoreX accounts](proofs/OWNER_TEST.md)** · **[Repo](https://github.com/Techkeyy/segni)**
+**[Demo video](https://youtu.be/HpPLyTKLB34)** · **[Live app](https://segni-ebon.vercel.app)** · **[A real petition, read live](https://segni-ebon.vercel.app/#/p/qor16624e98e30qjhavv328chjye29xke700yp4626?b=11079256)** · **[Proof: two QoreX accounts](proofs/OWNER_TEST.md)** · **[Repo](https://github.com/Techkeyy/segni)**
 
 ![Segni home page: a letter being signed, with a seal tick next to each name](docs/screenshots/hero.png)
 
