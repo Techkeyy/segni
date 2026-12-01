@@ -148,7 +148,7 @@ The browser reads `https://api-testnet.qore.host` directly (it sends CORS header
 
 ## AI usage
 
-This project was built with AI assistance: Claude directed the work and Claude sub-agents wrote most of the code and the redesign, under my review. The decisions, hand-offs and test results are logged in [`docs/director.md`](docs/director.md).
+This project was built with AI assistance: Claude directed the work and Claude sub-agents wrote most of the code and the redesign, under my review. The decisions, hand-offs and test results are logged in [`docs/director.md`](docs/director.md); see [`AI_USAGE.md`](AI_USAGE.md) for what AI did and what it got wrong.
 
 ## Licence
 
