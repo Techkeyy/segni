@@ -60,10 +60,13 @@ export function Signatures({ tally, demo }: { tally: Tally; demo?: boolean }) {
   const shown = showAll ? rows : rows.slice(0, 50);
   return (
     <>
-      <ol className="sigs">
+      <ol className="sigs" aria-label="Signature sheet">
         {shown.map((r) => (
           <li key={r.hash + r.status} className={`sig ${r.status}`}>
             <span className="who">{r.name ?? <em>unreadable memo</em>}</span>
+            {r.status === "counted" && (
+              <svg className="tick" width="16" height="16" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="7.5" /><path d="M5.4 9.3l2.4 2.4 4.8-5.2" /></svg>
+            )}
             <span className="meta">
               {shortAddr(r.sender)} · {fmtDate(r.time)} · block {r.height}
             </span>
@@ -91,6 +94,7 @@ export function Letter({ p, text }: { p: Petition; text?: string }) {
   const ok = text === undefined ? undefined : textMatches(text, p.textHash);
   return (
     <article className="letter">
+      <p className="eyebrow">Open letter</p>
       <h1>{p.title}</h1>
       {text === undefined ? (
         <div className="notice">

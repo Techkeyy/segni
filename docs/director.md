@@ -1,8 +1,8 @@
 # Segni: director log
 
 Director: Claude (master director skill, Desktop/skill/master director skill.txt). Builders: Sonnet sub-agents. Owner asks to minimise credit use.
-Fest: QoreChain Build Before Q-Day, **Quantum Pass** (10 x $150 jury, 20 x $50 raffle). Deadline 2026-12-02 23:59 UTC. Main entry Hanko (Encrypted Apps) is separate: own repo, no shared code.
-Research: Desktop/skill/idea-research/qorechain-quantum-pass-idea-research.md (runs 3-4, as "Undersigned"; owner renamed it **Segni**).
+Fest: QoreChain Build Before Q-Day, **Quantum Pass** (10 x $150 jury, 20 x $50 raffle). Deadline 2026-12-02 23:59 UTC.
+Research: Desktop/skill/idea-research/qorechain-quantum-pass-idea-research.md.
 
 ## Product
 Petitions and open letters where each signature is a hybrid-signed (secp256k1 + ML-DSA-87) QoreX MsgSend with a memo, sent to an address derived per petition. The page builds count and signer list only from chain reads. Lead with the petition, not the crypto.

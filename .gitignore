@@ -6,5 +6,4 @@ dist
 .vercel
 *.log
 .DS_Store
-
-.vercel
+.claude
