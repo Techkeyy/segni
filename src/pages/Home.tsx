@@ -35,6 +35,7 @@ function Hero() {
           <a className="btn ghost" href={FEATURED_PATH}>See a real one</a>
         </div>
       </div>
+      <div className="hero-art">
       <figure className="sheet" aria-label="Illustration of a letter being signed">
         <div className="sheet-head">
           <span className="sheet-kicker">Open letter</span>
@@ -53,6 +54,11 @@ function Hero() {
         </ol>
         <figcaption>Illustration. A real petition is read live further down.</figcaption>
       </figure>
+      <picture>
+        <source srcSet="/quill.webp" type="image/webp" />
+        <img className="quill" src="/quill.jpg" width="736" height="736" alt="" aria-hidden="true" decoding="async" />
+      </picture>
+      </div>
     </section>
   );
 }

@@ -143,6 +143,7 @@ The browser reads `https://api-testnet.qore.host` directly (it sends CORS header
 ## Credits
 
 - **create-qorechain-dapp** scaffolded the project; **QoreX** (`window.qorex.native`) signs and broadcasts; QoreChain public REST, CometBFT RPC and the QoreChain explorer. `@qorechain/sdk` is a scaffold dependency.
+- Hero woodcut (quill and inkwell) supplied by the project owner.
 - `@noble/hashes` and `@scure/base` for SHA-256 and bech32.
 - Fonts, via Google Fonts under the SIL Open Font License: Young Serif (headings), Newsreader (letters), Instrument Sans (interface), IBM Plex Mono (hashes and memos), Caveat (signatures).
 
