@@ -36,3 +36,4 @@ Petitions and open letters where each signature is a hybrid-signed (secp256k1 + 
 
 **Open issues / unverified:** no QoreX session so create and sign txs are untested (window.qorex.native.signAndBroadcast per docs; `txHash` assumed to be the Cosmos hash; `height` may be absent, then the link omits `b`). Send to a fresh derived address untested. Whether `#fragment` survives link.qore.network/browse unknown. Single-wallet, pruning, testnet, dust limits are on the page and in the README. No featured image or video yet. Mobile: sign card sits above the letter on narrow screens.
 - 2026-12-01 director: segni.vercel.app belongs to someone else (Nuxt page); real alias is segni-ebon.vercel.app, refs fixed. Repo pushed to GitHub Techkeyy/segni.
+- 2026-12-01 owner test PASSED: create + 4 signatures from 2 QoreX accounts, dedupe correct, all PQCHybridSignature (proofs/OWNER_TEST.md).
