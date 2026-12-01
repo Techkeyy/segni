@@ -25,7 +25,7 @@ Segni is for anyone who writes an open letter and wants readers to trust the cou
 | Signature 1 (account A, counted) | [`31D7FF81…CF86C`](https://explore.qore.network/tx/31D7FF81C9240B87F45B09F623AB79B980408DCD1377B65AFE720A297AFCF86C?network=testnet) |
 | Signature 4 (account B, counted) | [`AF7D1971…49F89F`](https://explore.qore.network/tx/AF7D19710C95F32F8D4DBA5F8EBC36BD9C85A8BC9AAE4BBE728DC9D92349F89F?network=testnet) |
 
-Every one of those transactions carries `/qorechain.pqc.v1.PQCHybridSignature` (ML-DSA-87 next to secp256k1), checked by REST read-back. The full table is in [`proofs/OWNER_TEST.md`](proofs/OWNER_TEST.md). That share link carries no letter text, so the petition page shows the signed fingerprint instead of the "text matches" check.
+Every one of those transactions carries `/qorechain.pqc.v1.PQCHybridSignature` (ML-DSA-87 next to secp256k1), checked by REST read-back. The full table is in [`proofs/OWNER_TEST.md`](proofs/OWNER_TEST.md). The link carries the letter text, and the page shows "Text matches the signed hash".
 
 ## Why this exists
 

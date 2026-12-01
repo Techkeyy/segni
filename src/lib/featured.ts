@@ -8,4 +8,4 @@ export const FEATURED = {
 
 export const GITHUB = "https://github.com/Techkeyy/segni";
 export const PROOF_URL = `${GITHUB}/blob/master/proofs/OWNER_TEST.md`;
-export const FEATURED_PATH = `#/p/${FEATURED.address}?b=${FEATURED.height}`;
+export const FEATURED_PATH = `#/p/${FEATURED.address}?x=aXQncyBuZWVkZWQ&b=${FEATURED.height}`;
